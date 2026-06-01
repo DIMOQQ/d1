@@ -1,0 +1,19 @@
+[project]
+name = "d1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "DIMOQQ",email = "dimas5112007@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.136.3,<0.137.0)",
+    "motor (>=3.7.1,<4.0.0)",
+    "pytest (>=9.0.3,<10.0.0)",
+    "uvicorn[all] (>=0.48.0,<0.49.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
