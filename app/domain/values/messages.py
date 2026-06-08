@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from domain.exceptions.message import TextTooLongException
 from domain.values.base import BaseValueObject
 
 @dataclass(frozen = True)
@@ -7,4 +8,4 @@ class Text(BaseValueObject):
 
     def validate(self):
         if len(self.value) > 300:
-            raise "Слишком длинное сообщение"
+            raise TextTooLongException(self.value)
